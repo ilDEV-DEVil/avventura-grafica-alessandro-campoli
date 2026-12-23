@@ -97,6 +97,7 @@ const GameContainer = ({ onBackToHome, onGameComplete, initialChapter = 0 }) => 
 
         <DialogueSystem
           dialogues={currentDialogues}
+          characters={gameConfig.characters}
           onChoice={handleChoice}
           onVideoStart={handleVideoStart}
           onVideoEnd={handleVideoEnd}

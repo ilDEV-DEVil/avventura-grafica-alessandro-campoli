@@ -5,7 +5,7 @@ import Checklist from './Checklist';
 import { features } from '../config/features';
 import './DialogueSystem.css';
 
-const DialogueSystem = ({ dialogues, onChoice, onVideoStart, onVideoEnd, onDialoguesComplete, onDialogueIndexChange }) => {
+const DialogueSystem = ({ dialogues, characters, onChoice, onVideoStart, onVideoEnd, onDialoguesComplete, onDialogueIndexChange }) => {
   const [currentDialogueIndex, setCurrentDialogueIndex] = useState(0);
   const [prevDialogues, setPrevDialogues] = useState(dialogues);
 
@@ -81,7 +81,9 @@ const DialogueSystem = ({ dialogues, onChoice, onVideoStart, onVideoEnd, onDialo
         <Checklist dialogue={currentDialogue} />
       ) : (
         <div className={`nes-container is-dark dialogue-text-box${currentDialogue.character ? ' with-title' : ''}`}>
-            {currentDialogue.character && <p className="title">{currentDialogue.character}</p>}
+            {currentDialogue.character && (
+              <p className="title">{characters?.[currentDialogue.character]?.name || currentDialogue.character}</p>
+            )}
             <div className="dialogue-text-scroll">
               <p>{currentDialogue.text || (currentDialogue.type === 'video' ? '🎬 Video non ancora disponibile.' : '')}</p>
             </div>
