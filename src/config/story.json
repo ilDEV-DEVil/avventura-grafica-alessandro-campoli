@@ -1,29 +1,29 @@
 {
   "title": "Le improbabili gesta di Fede, il Bardo",
   "subtitle": "Massimo risultato. Minimo sforzo.",
-  "backgroundMusic": "/audio/heroic-quest-theme.mp3",
+  "backgroundMusic": "audio/heroic-quest-theme.mp3",
   "landingPageUrl": "https://ildev-devil.github.io/level_up/",
-  "homeBackground": { "desktop": "/images/backgrounds/home-desktop.png", "mobile": "/images/backgrounds/home-mobile.png" },
+  "homeBackground": { "desktop": "images/backgrounds/home-desktop.png", "mobile": "images/backgrounds/home-mobile.png" },
   "package": 3,
   "characters": {
-    "Leo": { "name": "Leo (DM)", "image": "/images/characters/leo.png" },
-    "Fede": { "name": "Fede", "image": "/images/characters/fede.png" },
-    "Mariama": { "name": "Mariama", "image": "/images/characters/mariama.png" },
-    "Lucilla": { "name": "Lucilla", "image": "/images/characters/lucilla.png" },
-    "Ale": { "name": "Ale", "image": "/images/characters/ale.png" },
-    "Eli": { "name": "Eli", "image": "/images/characters/eli.png" },
-    "Paolo": { "name": "Paolo", "image": "/images/characters/paolo.png" },
-    "Claude": { "name": "Claude", "image": "/images/characters/claude.png" },
-    "GPT": { "name": "GPT", "image": "/images/characters/gpt.png" },
-    "Gemini": { "name": "Gemini", "image": "/images/characters/gemini.png" },
-    "Mostro": { "name": "Mostro", "image": "/images/characters/mostro.png" },
-    "Mimic": { "name": "Mimic", "image": "/images/characters/mimic.png" },
-    "Fede-reale": { "name": "Fede", "image": "/images/characters/fede-reale.png" },
-    "Leo-reale": { "name": "Leo", "image": "/images/characters/leo-reale.png" },
-    "Eli-reale": { "name": "Eli", "image": "/images/characters/eli-reale.png" }
+    "Leo": { "name": "Leo (DM)", "image": "images/characters/leo.png" },
+    "Fede": { "name": "Fede", "image": "images/characters/fede.png" },
+    "Mariama": { "name": "Mariama", "image": "images/characters/mariama.png" },
+    "Lucilla": { "name": "Lucilla", "image": "images/characters/lucilla.png" },
+    "Ale": { "name": "Ale", "image": "images/characters/ale.png" },
+    "Eli": { "name": "Eli", "image": "images/characters/eli.png" },
+    "Paolo": { "name": "Paolo", "image": "images/characters/paolo.png" },
+    "Claude": { "name": "Claude", "image": "images/characters/claude.png" },
+    "GPT": { "name": "GPT", "image": "images/characters/gpt.png" },
+    "Gemini": { "name": "Gemini", "image": "images/characters/gemini.png" },
+    "Mostro": { "name": "Mostro", "image": "images/characters/mostro.png" },
+    "Mimic": { "name": "Mimic", "image": "images/characters/mimic.png" },
+    "Fede-reale": { "name": "Fede", "image": "images/characters/fede-reale.png" },
+    "Leo-reale": { "name": "Leo", "image": "images/characters/leo-reale.png" },
+    "Eli-reale": { "name": "Eli", "image": "images/characters/eli-reale.png" }
   },
   "items": {
-    "triangolo": { "name": "Triangolo del Minimo Sforzo", "image": "/images/items/triangolo.png" },
+    "triangolo": { "name": "Triangolo del Minimo Sforzo", "image": "images/items/triangolo.png" },
     "frammento-1": { "name": "Primo frammento della Chiave della pipa Glo", "image": "" },
     "frammento-2": { "name": "Secondo frammento della Chiave della pipa Glo", "image": "" },
     "frammento-3": { "name": "Terzo frammento della Chiave della pipa Glo", "image": "" },
@@ -33,14 +33,14 @@
     "d10-destino": { "name": "D10 del Destino", "image": "" },
     "cristallo-six-seven": { "name": "Cristallo del Six Seven", "image": "" },
     "chiave-cinque-legami": { "name": "Chiave dei Cinque Legami", "image": "" },
-    "sacra-pipa-glo": { "name": "La Sacra Pipa Glo", "image": "/images/items/sacra-pipa-glo.png" }
+    "sacra-pipa-glo": { "name": "La Sacra Pipa Glo", "image": "images/items/sacra-pipa-glo.png" }
   },
   "chapters": [
     {
       "id": 1,
       "title": "Prologo",
       "selectable": true,
-      "background": { "desktop": "/images/backgrounds/studio-desktop.png", "mobile": "/images/backgrounds/studio-mobile.png" },
+      "background": { "desktop": "images/backgrounds/studio-desktop.png", "mobile": "images/backgrounds/studio-mobile.png" },
       "dialogues": [
         { "id": 1, "character": "Leo", "text": "Avvicinatevi, viandanti.", "type": "dialogue" },
         { "id": 2, "character": "Leo", "text": "Quella che sto per raccontarvi è una storia di coraggio, sacrificio e imprese leggendarie.", "type": "dialogue" },
@@ -56,7 +56,7 @@
       "id": 2,
       "title": "Prologo",
       "selectable": false,
-      "background": { "desktop": "/images/backgrounds/camera-notte-desktop.png", "mobile": "/images/backgrounds/camera-notte-mobile.png" },
+      "background": { "desktop": "images/backgrounds/camera-notte-desktop.png", "mobile": "images/backgrounds/camera-notte-mobile.png" },
       "dialogues": [
         { "id": 9, "character": "Leo", "text": "Il nostro eroe era impegnato in una sanguinosa guerra contro le forze del caos.", "type": "dialogue" },
         { "id": 10, "character": "Leo", "text": "Interi eserciti rispondevano ai suoi ordini. Migliaia di vite dipendevano dalle sue decisioni.", "type": "dialogue" },
@@ -76,7 +76,7 @@
       "id": 3,
       "title": "Prologo",
       "selectable": false,
-      "background": { "desktop": "/images/backgrounds/foresta-portale-desktop.png", "mobile": "/images/backgrounds/foresta-portale-mobile.png" },
+      "background": { "desktop": "images/backgrounds/foresta-portale-desktop.png", "mobile": "images/backgrounds/foresta-portale-mobile.png" },
       "dialogues": [
         { "id": 21, "character": "Fede", "text": "Che è successo?!", "type": "dialogue" },
         { "id": 22, "character": "Leo", "text": "Finalmente!", "type": "dialogue" },
@@ -133,7 +133,7 @@
       "id": 4,
       "title": "Prologo",
       "selectable": false,
-      "background": { "desktop": "/images/backgrounds/foresta-portale-desktop.png", "mobile": "/images/backgrounds/foresta-portale-mobile.png" },
+      "background": { "desktop": "images/backgrounds/foresta-portale-desktop.png", "mobile": "images/backgrounds/foresta-portale-mobile.png" },
       "dialogues": [
         { "id": 52, "character": "Leo", "text": "Ora scegli il tuo strumento musicale.", "type": "dialogue" },
         { "id": 53, "character": "Leo", "text": "Il liuto richiede anni di studio. L'arpa richiede grande coordinazione. Il violino...", "type": "dialogue" },
@@ -166,7 +166,7 @@
       "id": 5,
       "title": "Capitolo 1: Le bestie dell'insolvenza",
       "selectable": true,
-      "background": { "desktop": "/images/backgrounds/villaggio-desktop.png", "mobile": "/images/backgrounds/villaggio-mobile.png" },
+      "background": { "desktop": "images/backgrounds/villaggio-desktop.png", "mobile": "images/backgrounds/villaggio-mobile.png" },
       "dialogues": [
         { "id": 66, "character": "Fede", "text": "Eccomi dopo un viaggio lungo, estenuante e ricco di insidie...", "type": "dialogue" },
         { "id": 67, "character": "Leo", "text": "di solo sette minuti.", "type": "dialogue" },
@@ -259,7 +259,7 @@
       "id": 6,
       "title": "Capitolo 1: Le bestie dell'insolvenza",
       "selectable": false,
-      "background": { "desktop": "/images/backgrounds/villaggio-desktop.png", "mobile": "/images/backgrounds/villaggio-mobile.png" },
+      "background": { "desktop": "images/backgrounds/villaggio-desktop.png", "mobile": "images/backgrounds/villaggio-mobile.png" },
       "dialogues": [
         { "id": 134, "character": "Leo", "text": "Mentre le creature elaboravano la richiesta, Mariama le colpì con una serie di frecce acrobatiche.", "type": "dialogue" },
         { "id": 135, "character": "Leo", "text": "Una capriola, un salto mortale e un ultimo colpo perfettamente calibrato.", "type": "dialogue" },
@@ -288,7 +288,7 @@
       "id": 7,
       "title": "Capitolo 2: Il santuario del dumpling eterno",
       "selectable": true,
-      "background": { "desktop": "/images/backgrounds/cucina-desktop.png", "mobile": "/images/backgrounds/cucina-mobile.png" },
+      "background": { "desktop": "images/backgrounds/cucina-desktop.png", "mobile": "images/backgrounds/cucina-mobile.png" },
       "dialogues": [
         { "id": 156, "character": "Leo", "text": "Il nostro eroe raggiunse il santuario della più potente curatrice del regno.", "type": "dialogue" },
         { "id": 157, "character": "Leo", "text": "Una paladina capace di guarire qualsiasi ferita, respingere qualsiasi nemico e nutrire un esercito di mille uomini.", "type": "dialogue" },
@@ -352,9 +352,9 @@
       "id": 8,
       "title": "Capitolo 2: Il santuario del dumpling eterno",
       "selectable": false,
-      "background": { "desktop": "/images/backgrounds/cucina-desktop.png", "mobile": "/images/backgrounds/cucina-mobile.png" },
+      "background": { "desktop": "images/backgrounds/cucina-desktop.png", "mobile": "images/backgrounds/cucina-mobile.png" },
       "dialogues": [
-        { "id": 570, "text": "Fede che mangia", "videoPath": "/videos/fede-che-mangia.mp4", "type": "video" },
+        { "id": 570, "text": "Fede che mangia", "videoPath": "videos/fede-che-mangia.mp4", "type": "video" },
         {
           "id": 195,
           "type": "checklist",
@@ -398,7 +398,7 @@
       "id": 9,
       "title": "Capitolo 3: Il demone dell'otturatore",
       "selectable": true,
-      "background": { "desktop": "/images/backgrounds/mercato-desktop.png", "mobile": "/images/backgrounds/mercato-mobile.png" },
+      "background": { "desktop": "images/backgrounds/mercato-desktop.png", "mobile": "images/backgrounds/mercato-mobile.png" },
       "dialogues": [
         { "id": 223, "character": "Leo", "text": "Nel mercato degli artefatti proibiti combatteva uno dei guerrieri più veloci del regno.", "type": "dialogue" },
         { "id": 224, "character": "Leo", "text": "Un uomo che aveva rinunciato alle armi tradizionali per affidarsi esclusivamente ai propri pugni.", "type": "dialogue" },
@@ -491,7 +491,7 @@
       "id": 10,
       "title": "Capitolo 3: Il demone dell'otturatore",
       "selectable": false,
-      "background": { "desktop": "/images/backgrounds/mercato-desktop.png", "mobile": "/images/backgrounds/mercato-mobile.png" },
+      "background": { "desktop": "images/backgrounds/mercato-desktop.png", "mobile": "images/backgrounds/mercato-mobile.png" },
       "dialogues": [
         { "id": 287, "character": "Ale", "text": "Finalmente!", "type": "dialogue" },
         { "id": 575, "character": "Mimic", "text": "...click.", "type": "dialogue" },
@@ -522,7 +522,7 @@
       "id": 11,
       "title": "Capitolo 4: La custode dell'aura",
       "selectable": true,
-      "background": { "desktop": "/images/backgrounds/torre-ingresso-desktop.png", "mobile": "/images/backgrounds/torre-ingresso-mobile.png" },
+      "background": { "desktop": "images/backgrounds/torre-ingresso-desktop.png", "mobile": "images/backgrounds/torre-ingresso-mobile.png" },
       "dialogues": [
         { "id": 310, "character": "Leo", "text": "L'accesso alla torre del necromante era protetto da una giovane apprendista maga.", "type": "dialogue" },
         { "id": 311, "character": "Leo", "text": "Non utilizzava spade, archi o incantesimi tradizionali.", "type": "dialogue" },
@@ -604,7 +604,7 @@
       "id": 12,
       "title": "Capitolo 4: La custode dell'aura",
       "selectable": false,
-      "background": { "desktop": "/images/backgrounds/torre-ingresso-desktop.png", "mobile": "/images/backgrounds/torre-ingresso-mobile.png" },
+      "background": { "desktop": "images/backgrounds/torre-ingresso-desktop.png", "mobile": "images/backgrounds/torre-ingresso-mobile.png" },
       "dialogues": [
         {
           "id": 367,
@@ -642,7 +642,7 @@
         { "id": 383, "character": "Eli", "text": "Nessun mortale ci era mai riuscito.", "type": "dialogue" },
         { "id": 384, "character": "Fede", "text": "Quindi adesso ho aura?", "type": "dialogue" },
         { "id": 385, "character": "Eli", "text": "Hai un'aura assurda.", "type": "dialogue" },
-        { "id": 576, "videoPath": "/videos/six-seven.mp4", "type": "video" },
+        { "id": 576, "videoPath": "videos/six-seven.mp4", "type": "video" },
         { "id": 386, "character": "Fede", "text": "Quindi posso passare?", "type": "dialogue" },
         { "id": 387, "character": "Eli", "text": "Assolutamente sì.", "type": "dialogue" },
         { "id": 388, "character": "Fede", "text": "Finalmente.", "type": "dialogue" },
@@ -661,7 +661,7 @@
       "id": 13,
       "title": "Capitolo 5: Il necromante delle intelligenze arcane",
       "selectable": true,
-      "background": { "desktop": "/images/backgrounds/biblioteca-torre-desktop.png", "mobile": "/images/backgrounds/biblioteca-torre-mobile.png" },
+      "background": { "desktop": "images/backgrounds/biblioteca-torre-desktop.png", "mobile": "images/backgrounds/biblioteca-torre-mobile.png" },
       "dialogues": [
         { "id": 399, "character": "Leo", "text": "In cima alla torre viveva il più grande necromante di Modafonia.", "type": "dialogue" },
         { "id": 400, "character": "Leo", "text": "Un uomo ambizioso, determinato e costantemente impegnato nel superamento dei propri limiti.", "type": "dialogue" },
@@ -737,7 +737,7 @@
       "id": 14,
       "title": "Capitolo 5: Il necromante delle intelligenze arcane",
       "selectable": false,
-      "background": { "desktop": "/images/backgrounds/biblioteca-torre-desktop.png", "mobile": "/images/backgrounds/biblioteca-torre-mobile.png" },
+      "background": { "desktop": "images/backgrounds/biblioteca-torre-desktop.png", "mobile": "images/backgrounds/biblioteca-torre-mobile.png" },
       "dialogues": [
         { "id": 450, "character": "Paolo", "text": "L'Archivio delle Creature Impossibili...", "type": "dialogue" },
         { "id": 451, "character": "Paolo", "text": "È una sezione proibita della mia biblioteca.", "type": "dialogue" },
@@ -783,7 +783,7 @@
       "id": 15,
       "title": "Capitolo Finale: La Sacra Pipa Glo",
       "selectable": true,
-      "background": { "desktop": "/images/backgrounds/biblioteca-torre-finale-desktop.png", "mobile": "/images/backgrounds/biblioteca-torre-finale-mobile.png" },
+      "background": { "desktop": "images/backgrounds/biblioteca-torre-finale-desktop.png", "mobile": "images/backgrounds/biblioteca-torre-finale-mobile.png" },
       "dialogues": [
         { "id": 491, "character": "Paolo", "text": "Bravo, Fede. Hai recuperato tutti e cinque i frammenti.", "type": "dialogue" },
         { "id": 492, "character": "Fede", "text": "Quindi adesso posso tornare a casa?", "type": "dialogue" },
@@ -833,7 +833,7 @@
       "id": 16,
       "title": "Epilogo: Il risveglio del Bardo",
       "selectable": true,
-      "background": "/images/backgrounds/camera-mattina.png",
+      "background": "images/backgrounds/camera-mattina.png",
       "dialogues": [
         { "id": 533, "character": "Eli-reale", "text": "FEDEEEE!", "type": "dialogue" },
         { "id": 534, "character": "Eli-reale", "text": "FEDE, SVEGLIATI!", "type": "dialogue" },
@@ -888,9 +888,9 @@
       "id": 17,
       "title": "Dedica finale",
       "selectable": false,
-      "background": { "desktop": "/images/backgrounds/home-desktop.png", "mobile": "/images/backgrounds/home-mobile.png" },
+      "background": { "desktop": "images/backgrounds/home-desktop.png", "mobile": "images/backgrounds/home-mobile.png" },
       "dialogues": [
-        { "id": 577, "videoPath": "/videos/dedica-finale.mp4", "type": "video" },
+        { "id": 577, "videoPath": "videos/dedica-finale.mp4", "type": "video" },
         { "id": 565, "character": "Leo", "text": "Fede, questa volta l'avventura era dedicata a te.", "type": "dialogue" },
         { "id": 566, "character": "Leo", "text": "Ma le avventure più belle sono quelle che viviamo insieme, anche quando non ci sono draghi, mostri o artefatti leggendari da recuperare.", "type": "dialogue" },
         { "id": 567, "character": "Leo", "text": "Continua a essere curioso, a farci ridere e a trovare soluzioni che nessun altro avrebbe mai immaginato.", "type": "dialogue" },
