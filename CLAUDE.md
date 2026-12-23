@@ -16,7 +16,7 @@ npm run preview   # preview the production build
 npm run lint      # eslint .
 ```
 
-There is no test suite/runner configured in this repo.
+There is no test suite/runner configured in this repo. CI (`.github/workflows/build.yml`) runs `npm ci && npm run build` on every push and PR — no lint step, no tests.
 
 ## Architecture
 
